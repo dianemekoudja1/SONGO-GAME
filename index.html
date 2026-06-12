@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songo — Version Locale</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <div class="player-bar">
+    <div class="player-label" id="lbl-nord">JOUEUR NORD</div>
+    <div class="title">SONGO</div>
+    <div class="player-label" id="lbl-sud">JOUEUR SUD</div>
+  </div>
+
+  <div class="board">
+    <div class="row nord" id="row-nord"></div>
+    <div class="divider"></div>
+    <div class="row sud"  id="row-sud"></div>
+  </div>
+
+  <div class="scores-row">
+    <div class="score-box">
+      <div class="score-num" id="score-nord">0</div>
+      <div class="score-lbl">JOUEUR NORD</div>
+    </div>
+    <div class="total-info" id="total-info">70 graines</div>
+    <div class="score-box">
+      <div class="score-num" id="score-sud">0</div>
+      <div class="score-lbl">JOUEUR SUD</div>
+    </div>
+  </div>
+
+  <div id="status">Tour de Joueur Sud — cliquez une case</div>
+  <button id="btn-reset">Nouvelle partie</button>
+
+  <!-- ÉCRAN DE VICTOIRE -->
+  <div id="victory-overlay">
+    <div class="victory-card">
+      <div class="victory-icon" id="v-icon">🏆</div>
+      <div class="victory-tag"  id="v-tag">Victoire</div>
+      <div class="victory-title" id="v-title">JOUEUR NORD gagne !</div>
+      <div class="victory-divider"></div>
+      <div class="victory-scores">
+        <div class="vs-box" id="vs-nord">
+          <div class="vs-num"  id="v-score-nord">0</div>
+          <div class="vs-name">JOUEUR NORD</div>
+        </div>
+        <div class="vs-sep">vs</div>
+        <div class="vs-box" id="vs-sud">
+          <div class="vs-num"  id="v-score-sud">0</div>
+          <div class="vs-name">JOUEUR SUD</div>
+        </div>
+      </div>
+      <div class="victory-subtitle" id="v-reason"></div>
+      <div class="victory-divider"></div>
+      <button id="btn-play-again">Rejouer</button>
+    </div>
+  </div>
+
+</div>
+<script src="game.js"></script>
+</body>
+</html>
